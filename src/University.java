@@ -1,4 +1,4 @@
-public class Univercity {
+public class University {
     String name;
     int yearOfTheFoundation;
     int student;
